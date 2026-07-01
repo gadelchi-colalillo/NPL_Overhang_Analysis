@@ -80,7 +80,6 @@ restore
 
 * -------------------------------------------------------
 * PART 4 — Main Regressions: NPL Effect on Loan Growth (H1)
-* Table 2
 * -------------------------------------------------------
 
 * Column 1: baseline (NPL + GDP)
@@ -109,7 +108,6 @@ esttab m1 m2 m3 m4 using table2.tex, replace ///
 
 * -------------------------------------------------------
 * PART 5 — GIPS Heterogeneity (H2, GIPS component)
-* Table 3
 * -------------------------------------------------------
 
 * Column 1: interaction, no additional controls
@@ -138,7 +136,6 @@ esttab g1 g2 g3 g4 using table3.tex, replace ///
 
 * -------------------------------------------------------
 * PART 6 — Split-Period Regressions (H2, temporal component)
-* Table 4
 * -------------------------------------------------------
 
 * Column 1: full sample, crisis period (2008-2012)
@@ -167,7 +164,6 @@ esttab p1 p2 p3 p4 using table4.tex, replace ///
 
 * -------------------------------------------------------
 * PART 7 — Robustness Checks
-* Table 5
 * -------------------------------------------------------
 
 * R1: country x year FE (replaces plain year FE)
