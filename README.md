@@ -3,7 +3,6 @@
 Empirical analysis of whether non-performing loan (NPL) accumulation suppressed credit supply in European banks over the period 2008–2019, with a focus on banks from Greece, Italy, Portugal, and Spain (GIPS) during and after the Sovereign Debt Crisis.
 
 Paper: [giovanni_adelchi_colalillo_NPL.pdf](giovanni_adelchi_colalillo_NPL.pdf)  
-Code walkthrough: [stata_study_guide.pdf](stata_study_guide.pdf)
 
 ## Research questions
 
